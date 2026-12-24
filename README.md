@@ -1,6 +1,6 @@
 # Hi, I'm Venkat Karthik 👋
 
-**3rd Year B.Tech CSE (Core) @ HITAM | Java Developer Intern @ Galactix Solutions**
+**Third-year B.Tech CSE (Core) @ HITAM | Java Developer Intern @ Galactix Solutions**
 
 Backend and AI/ML developer based in Vijayawada, India, building practical software for real problems — from public-health and sustainability platforms to Indic text-to-speech.
 
